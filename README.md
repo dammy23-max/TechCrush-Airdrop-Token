@@ -22,7 +22,43 @@ This contract is responsible for distributing the `TechCrushToken` to multiple a
 
 ### Prerequisites
 
-- [Foundry](https://getfoundry.sh/): A blazing fast, portable and modular toolkit for Ethereum application development.
+[Foundry](https://getfoundry.sh/) is required to build and test this project.
+
+**macOS / Linux**
+
+Open your terminal and run the following command:
+```bash
+curl -L https://foundry.paradigm.xyz | bash
+```
+This will download `foundryup`. Then install Foundry by running:
+```bash
+foundryup
+```
+
+**Windows**
+
+Foundry is best used on Windows through the Windows Subsystem for Linux (WSL).
+
+1.  **Install WSL**:
+    Open PowerShell as an administrator and run:
+    ```powershell
+    wsl --install
+    ```
+    Follow the on-screen instructions and reboot if prompted.
+
+2.  **Install Foundry in WSL**:
+    Open your Linux terminal (e.g., Ubuntu) and run:
+    ```bash
+    curl -L https://foundry.paradigm.xyz | bash
+    foundryup
+    ```
+
+**Verification**
+
+To verify Foundry is installed correctly, open a new terminal and run:
+```bash
+forge --version
+```
 
 ### Installation
 
